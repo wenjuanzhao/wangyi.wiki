@@ -10,3 +10,4 @@ Getters：读取数据库  不会对数据库进行修改
 # 模块的划分
 ![](https://github.com/wenjuanzhao/wangyi/blob/master/biji/%E6%A8%A1%E5%9D%97fen1.png)
 ![](https://github.com/wenjuanzhao/wangyi/blob/master/biji/%E6%A8%A1%E5%9D%972%E5%88%862.png)
+![](https://github.com/wenjuanzhao/wangyi/blob/master/biji/2017-06-18_142342.png)
